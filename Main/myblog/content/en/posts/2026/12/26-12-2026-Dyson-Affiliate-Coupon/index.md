@@ -13,5 +13,5 @@ Styling	Airwrap
 Fast drying	Supersonic
 A cleaner home	Cordless vacuums
 Discount code	FF (5% off, Saudi Arabia and UAE only)
-</div> <!-- ============================================ --> <!-- Call to Action --> <!-- ============================================ --> <div dir="ltr" style="background: #ffffff; color: #2b1838; padding: 1.2rem 2rem; border-radius: 40px; margin: 2rem 0; text-align: center; border: 1px dashed #6d2457;"> 💬 <span style="color: #2b1838;">Which Dyson would change your routine most? Tell me in the comments 👇</span> </div>
+</div> <!-- ============================================ --> <!-- Call to Action --> <!-- ============================================ --> <div dir="ltr" style="background: #ffffff; color: #2b1838; padding: 1.2rem 2rem; border-radius: 40px; margin: 2rem 0; text-align: center; border: 1px dashed #6d2457;"> 💬 <span style="color: #2b1838;">Which Dyson would change your routine most? Tell me in a message </span> </div>
 <p style="text-align: center; color: #8a7a8f; font-size: 0.85rem; margin-top: 2rem;">Designed by <span style="color: #a0447f;">Nemah Alsayed</span>. Contact for custom file requests.</p>
